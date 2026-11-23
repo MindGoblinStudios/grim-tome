@@ -14,7 +14,7 @@ Keep a shared agent repository current without treating a dirty tree as blanket 
 
 1. Read the repository instructions and commit-hygiene rules.
 2. Inspect the branch, staged and unstaged changes, active Git operations, and remote relationship.
-3. Fetch the remote. Fast-forward when safe; do not silently rebase, stash, reset, resolve conflicts, or rewrite history.
+3. Fetch the remote. Fast-forward when safe. If local main is ahead and behind (a clean split), follow the nightly-sync skill's Automatic Reconciliation rules: rebase or merge unpushed auto-sync-lane commits onto origin and push normally without asking. Never stash, reset, force-push, or rewrite pushed history.
 4. Classify every change:
    - `auto-sync`: coherent, low-risk, understood, and validated;
    - `approval`: large, sensitive, mixed, destructive, or uncertain;
@@ -47,7 +47,7 @@ Never commit `output/`, `tmp/`, generated workbench media, or unrelated staged w
 - Use focused commits; do not create a single miscellaneous nightly dump.
 - Push only commits created or explicitly approved by this sync run.
 - Never force-push.
-- On divergence, overlap, or push rejection, stop and report the smallest next action.
+- Stop and report the smallest next action only when reconciliation needs user judgment (out-of-lane local commits, unclear ownership, or a conflict the rules can't settle).
 
 ## Report
 
