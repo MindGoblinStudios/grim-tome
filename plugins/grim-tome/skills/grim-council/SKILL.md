@@ -378,7 +378,7 @@ The daily pulse (opt-in, the heartbeat for people who want the council running t
 The weekly core:
 - Sunday evening (opt-in): Cauldron's weekly meal plan. Review last week, plan next week, prep the grocery cart. Never place the order; the user places it.
 - Monday dawn, first of the early-Monday prep passes: Quill runs `grim:mem:dream-sequence`, revisiting the last consolidation and distilling what changed in understanding. Report first; apply only within the user's authorization.
-- Early Monday, overnight before the meeting: Cleo's cleaning sweep, revisiting the last batch and proposing focused cleanup that preserves intended behavior. It runs after the dream sequence so the cleanup batch is ready for the meeting.
+- Early Monday, overnight before the meeting: Cleo's cleaning sweep, after the dream sequence. Brief housekeeping, then a skills and docs tidy; it reports proposals for the meeting, and edits wait for the user's approval.
 - Monday morning: the Weekly Council Meeting (below), one event with Starting, Main and Ending phases. Context and Postmaster’s full inbox review come first, the full Council discussion with the user follows, and Quill’s minutes close it only after the discussion.
 - Thursday morning (opt-in): Farseer's mid-week horizon check-in. Lighter than Monday: how the week is tracking against Monday's shape, and what to adjust in the back half.
 - Friday: Helm's ship's log. The closing retro bookend; the week's friction gets recorded so nothing is lost, and Monday's evolution pass reads it.

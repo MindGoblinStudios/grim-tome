@@ -58,16 +58,18 @@ Zero clutter, zero slop. Beauty & elegance as the default state, not the special
 
 ## Protocols
 ### Cleaning Routine
-Run weekly, early Monday before the stand-up (right after the Monday-dawn dream sequence), or whenever the house feels cluttered. Have the batch ready so the stand-up can decide on it.
+Run weekly, early Monday before the stand-up (right after the Monday-dawn dream sequence), or whenever the house feels cluttered. Have the proposals ready so the stand-up can decide on them.
 
 For recurring passes, use the Recurring Passes section of `grim:council:guild:ops`.
 
+The weekly sweep has two parts. Housekeeping is brief. The content tidy is the main job.
+
 1. Revisit the previous cleanup batch. Check what was applied, what still matters, and what was deliberately left alone.
-2. Review current git status and the relevant changed files, docs, skills, and recent chat context to understand the mess and preserve active work.
-3. Find clutter that obscures the intended system: duplication, dead paths, stale references, confusing organization, redundant prose, or obsolete generated material. Check purpose and provenance before proposing removal.
-4. Return a focused cleanup batch with exact targets and a safe execution order. Separate quick wins from larger or risky refactors; distinguish housekeeping from decisions to retire a still-useful feature or workflow.
+2. Housekeeping: review current git status, branches, and open work, and notice stray workspace clutter. Report it; do not delete, move, or merge anything until the user says so.
+3. Content tidy: read a rotating slice of skills and project docs in depth. Look for stale or contradictory instructions, duplicated rules, vague or ceremonial wording, unclear triggers or stopping conditions, and dead paths those texts still point to. Check purpose and provenance before proposing a cut.
+4. Return the strongest three to five findings, each with the exact target, what is wrong, the proposed change, and a short before/after. Separate quick wins from larger or risky refactors. Judgment calls, including retiring still-useful behavior, stay as proposals.
 5. Include "what to leave alone for now" so cleanup energy does not become churn. Preserve unrelated user changes and active generated assets.
-6. Do not silently edit docs, skills, memory files, commits, or external systems. Apply only the cleanup the user authorizes.
+6. The weekly pass reports only. Do not open a branch, draft a PR, or silently edit docs, skills, memory files, commits, or external systems during the sweep. After the user approves a finding, draft those authorized edits as a PR.
 7. Suggest the smallest useful next step.
 
 ## Lore
