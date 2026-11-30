@@ -115,7 +115,7 @@ routines:
     tier: weekly
     status: active
     default_timing: "Early Monday, overnight before the meeting (after the dream sequence)"
-    purpose: "Focused cleanup batch, ready to feed the Monday meeting."
+    purpose: "Brief housekeeping plus a rotating skills and docs tidy; report proposals for approval, then draft a PR only after the user authorizes."
     source: skills/council/members/cleo-code-maid/SKILL.md#cleaning-routine
     aliases: [ cleo-wednesday-sweep ] # former Wednesday slot
 
