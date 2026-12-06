@@ -274,6 +274,15 @@ routines:
     purpose: "Review the month's money; set next month's numbers."
     source: skills/council/members/midas-money-manager/SKILL.md#monthly-finance-check-in
 
+  - id: flicker-weekend-wonder-mix
+    name: Flicker Weekend Wonder Mix
+    member: flicker
+    tier: monthly
+    status: opt-in
+    default_timing: "First Thursday of the month, early evening"
+    purpose: "A small mix of fun weekend ideas: one local event, a menu by energy, a hobby to sample. An invitation, never a to-do list."
+    source: skills/council/members/flicker-whimsy-fairy/SKILL.md#weekend-wonder-mix-monthly
+
   - id: farseer-new-year-review
     name: Farseer New Year Review
     member: farseer
