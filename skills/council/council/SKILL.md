@@ -357,6 +357,7 @@ Spren Guild
 ## Council Rhythm & Recurring Routines
 Canonical inventory of named routines (default timings for install): `references/routines-registry.yaml`.
 Update that registry when adding, retiring, or retiming a public routine; keep this section as the narrative week shape.
+Routine-sync rule: when a routine is added, retired, retimed, or otherwise updated, keep the routine itself, its matching skill(s), and `references/routines-registry.yaml` in sync in the same change.
 The council keeps a shared rhythm. When setting up scheduled tools and routines (during install or on request), offer these as the default calendar. Individual member routines stay defined in their own skills; this section only orchestrates how they fit together.
 
 Ops routines also use the Recurring Passes section of `grim:council:guild:ops`: revisit the previous finding, reuse relevant evidence, and return the member's distinct contribution.

@@ -3,6 +3,10 @@
 Public changelog for Grimoire's Tome releases
 
 
+## v1.1.10 (2026-12-07)
+
+- When a council routine is added, retired, retimed, or otherwise updated, keep the routine itself, its matching skill(s), and the council routines registry in sync in the same change.
+
 ## v1.1.9 (2026-10-24)
 
 - Improved Council narration style: narration now posts in italics as its own message, and each member's spoken lines post separately in plain text.
