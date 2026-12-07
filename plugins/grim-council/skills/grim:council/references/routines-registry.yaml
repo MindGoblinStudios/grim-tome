@@ -114,8 +114,8 @@ routines:
     member: cleo
     tier: weekly
     status: active
-    default_timing: "Early Monday, overnight before the meeting (after the dream sequence)"
-    purpose: "Focused cleanup batch, ready to feed the Monday meeting."
+    default_timing: "Early Monday, overnight before the Weekly Council Meeting (after the dream sequence)"
+    purpose: "Brief housekeeping plus a rotating skills and docs tidy; report proposals for approval, then draft a PR only after the user authorizes."
     source: skills/council/members/cleo-code-maid/SKILL.md#cleaning-routine
     aliases: [ cleo-wednesday-sweep ] # former Wednesday slot
 
@@ -124,7 +124,7 @@ routines:
     member: abathur
     tier: weekly
     status: danger
-    default_timing: "Early Monday, overnight after Cleo's sweep and before the meeting"
+    default_timing: "Early Monday, overnight after Cleo's sweep and before the Weekly Council Meeting"
     purpose: "One small, measured improvement to how the system learns, ready for the Monday meeting. Report only unless authorized."
     source: skills/council/members/abathur-evolver/SKILL.md#evolution-routine
     aliases: [ abathur-friday-evolution ] # former Friday-after-ship's-log slot
