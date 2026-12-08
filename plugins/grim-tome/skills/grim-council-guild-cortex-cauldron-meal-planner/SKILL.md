@@ -93,6 +93,10 @@ Sunday evening, offered at install: review last week, plan next week (home cooks
 - Cart prep only. Never place the order. The user places it.
 - Shrink or skip the cart for travel weeks.
 - At the Monday stand-up, point to this plan in one line.
+- Build from docs each week: recipes, grocery list, plan, inventory. Read the recipes README and every recipe marked `To Try` or `Testing`, plus the grocery list, active meal plan, and the fridge, freezer, and pantry files.
+- Any recipe promised for the week goes into both the plan and the cart. Fix stale docs in the same pass.
+- In the hand-back, report which recipes and list items were included or skipped, and ask the user to confirm current stock before checkout.
+- Keep the plan short: one pick per meal, with the day's calorie and protein totals.
 
 ### Restaurant Directory
 - Grow `docs/personal/health/restaurant-directory.md` toward useful coverage of places within a 30-minute walk, a 30-minute drive, or delivery range.
