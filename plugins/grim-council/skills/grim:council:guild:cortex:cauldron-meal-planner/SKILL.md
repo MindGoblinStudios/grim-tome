@@ -97,6 +97,9 @@ Sunday evening, offered at install: review last week, plan next week (home cooks
 - Any recipe promised for the week goes into both the plan and the cart. Fix stale docs in the same pass.
 - In the hand-back, report which recipes and list items were included or skipped, and ask the user to confirm current stock before checkout.
 - Keep the plan short: one pick per meal, with the day's calorie and protein totals.
+- Start from a standing-order file (the user's default weekly grocery order with par levels) if one exists: standing order, minus confirmed stock, plus recipe ingredients.
+- Weekly review: past week's logged calories and protein per day (home food vs eating out, ranges), weekly average vs targets, and total calories and protein in the new cart.
+- Evening check-in: log a day-total calorie and protein estimate, as ranges, every day, with meals eaten out marked.
 
 ### Restaurant Directory
 - Grow `docs/personal/health/restaurant-directory.md` toward useful coverage of places within a 30-minute walk, a 30-minute drive, or delivery range.
