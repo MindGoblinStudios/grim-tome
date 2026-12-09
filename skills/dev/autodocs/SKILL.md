@@ -5,6 +5,9 @@ description: Maintain a project's canonical documentation system so durable deci
 
 # AutoDocs
 
+## Default For Every Agent
+By default, anything the user reports or decides (numbers, logs, outcomes, appointments, decisions) is written to its matching doc and committed in the same turn, never left only in chat or private memory. Find that doc through the repository's docs index or routing map; if no doc exists, add one in the right folder. Read the matching doc before advising from it.
+
 ## Purpose
 
 Build a small, evolving source-of-truth documentation system that makes future work easier.
