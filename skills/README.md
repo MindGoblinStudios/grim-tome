@@ -7,7 +7,7 @@ The skills of Grimoire's Tome. Every folder here is a skill or a family of skill
 - `interface/` — the Grimterface: install, help, and update skills
 - `council/` — council parent, command actions, guilds, and public member roster
 - `dev/` — dev-loop utilities and autodocs
-- `start-new/` — brainstorm a new build and shape its design into a plan (`grim:start-new`)
+- `start-new/` — start a plan and clarify what you want to build (`grim:start-new`)
 - `lock-in/` — top-level reorientation skill (`grim:lock-in`)
 - `polish/` — top-level craft & refinement skill (`grim:polish`)
 - `mem/` — memory & reorientation procedures (chat-log-search, dream-sequence)
@@ -23,6 +23,7 @@ The skills of Grimoire's Tome. Every folder here is a skill or a family of skill
 - Grimoire, Helm, Quill, Ledger, Midas, Abathur, Cleo, Roger Roger, Lumen, Selene, Precog, Timekeeper, Farseer, Cauldron, Boulder, Gizmo, Flicker, Wick, Seeker, Postmaster
 
 ### Public Dev Skills
+- `start-new` (top level, `grim:start-new`)
 - `dev/git-commit-decanter`
 - `dev/tiramisu-task-decomp`
 - `dev/minion`

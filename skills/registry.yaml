@@ -1,6 +1,4 @@
 entries:
-  - id: grim:start-new
-    path: skills/start-new
   - id: grim:terface:install
     path: skills/terface/install
   - id: grim:terface:help
@@ -90,6 +88,8 @@ entries:
     path: skills/mem/dream-sequence
   - id: grim:mem:chat-log-search
     path: skills/mem/chat-log-search
+  - id: grim:start-new
+    path: skills/start-new
   - id: grim:lock-in
     path: skills/lock-in
   - id: grim:dev:mentor-review

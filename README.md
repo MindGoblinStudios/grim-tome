@@ -16,8 +16,6 @@ You notice portions of the text have been scratched out with ink. Someone has ma
 
 ---
 
-Have an idea you want to build? Try [Start New](#start-new) before installing the Tome.
-
 ## Quick Install
 
 - [Install ChatGPT plugin](https://github.com/MindGoblinStudios/grim-tome)
@@ -273,12 +271,11 @@ Time to explore the frontier.
 
 ## Table of Contents
 
-![Table of Contents, page one](images/01b-toc-page-1-nanobanana.jpg)
+![Table of Contents, page one](images/01b-toc-page-1-start-new.jpg)
 
 ![Table of Contents, page two](images/01c-toc-page-2-cortex-first.jpg)
 
 - Intro
-  - [Start New](#start-new)
   - [Quick Install](#quick-install)
   - [What is this?](#what-is-this)
   - [What's New](#whats-new)
@@ -291,6 +288,7 @@ Time to explore the frontier.
     - [Install, Help & Update (0.1, 0.2, 0.3)](#install-help--update-01-02-03)
   - [Chapter 1: Core Dev-loop Skills, Flows, & Agents utils](#chapter-1-core-dev-loop-skills-flows--agents-utils)
     - [Everyday Spells (1a)](#everyday-spells-1a)
+      - [Start New](#start-new)
     - [Dev (1b)](#dev-1b)
     - [Agent Ops & Working with Agents (1c)](#agent-ops--working-with-agents-1c)
     - [Expansion Packs (1d)](#expansion-packs-1d)
@@ -417,7 +415,7 @@ what does this tome do and what can I use it for based on what you already know 
 
 # Chapter 1: Core Dev-loop Skills, Flows, & Agents utils
 
-![Chapter 1: Core Dev-loop](images/03-ch1-core-dev-loop-flat-imagen.jpg)
+![Chapter 1: Core Dev-loop](images/03-ch1-core-dev-loop-start-new.jpg)
 
 ∿∿∿ ✧ Chapter 1: Core Dev-loop ✧ ∿∿∿
 
@@ -460,26 +458,7 @@ Three starter spells for shaping a new idea, picking up where you left off, and 
 | **Difficulty** | 🟦⬜⬜ Easy |
 | **Invocation** | **⚡ Auto** |
 
-Bring an idea you want to build. Your agent gathers relevant context, brainstorms with you, and asks about what the finished thing should feel like and do. Once the vision is clear enough to begin, you get a build plan.
-
-Use `/start new` in chat or select the installed skill. To try it before installing the Tome, share the linked skill file and your idea with your agent.
-
-<details>
-<summary>Examples</summary>
-
-```text
-/start new
-```
-
-```text
-/start new — I want to make a tiny game about tending a midnight garden.
-```
-
-```text
-/start new — Help me plan a photo journal that feels like opening a box of letters.
-```
-
-</details>
+Use `/start new` to start a plan. Your agent asks questions to clarify what you want to build.
 
 ---
 
