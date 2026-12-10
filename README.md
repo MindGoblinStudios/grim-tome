@@ -63,7 +63,7 @@ From a state of the art PRO enterprise grade vibecoding setup, thats actually ea
 
 ## What's New
 
-**v1.1.12 · Start New.** Use `/start new` to start a plan. Your agent asks questions to clarify what you want to build.
+**v1.1.12 · Start New.** Use `/grim:start-new` to start a plan. Your agent asks questions to clarify what you want to build.
 
 **v1.1.11 · AutoDocs writeback.** Agents save what you report or decide in the matching doc during the same turn and read it before advising.
 
@@ -447,6 +447,8 @@ Three starter spells for shaping a new idea, picking up where you left off, and 
 
 ### Start New
 
+🧭 /grim:start-new 🧭
+
 ![Start New](skills/start-new/assets/start-new-icon-small.png)
 
 | [Start New skill](skills/start-new/SKILL.md) | |
@@ -454,10 +456,12 @@ Three starter spells for shaping a new idea, picking up where you left off, and 
 | **Difficulty** | 🟦⬜⬜ Easy |
 | **Invocation** | **⚡ Auto** |
 
-Use `/start new` to start a plan. Your agent asks questions to clarify what you want to build.
+Start a plan. Your agent asks questions to clarify what you want to build.
+
+─────────────────────
 
 ```text
-/start new <describe what you want to build>
+/grim:start-new <describe what you want to build>
 ```
 
 ---

@@ -5,7 +5,7 @@ Public changelog for Grimoire's Tome releases
 
 ## v1.1.12 (2026-12-10)
 
-- Added [Start New](skills/start-new/SKILL.md). Use `/start new` to start a plan. Your agent asks questions to clarify what you want to build.
+- Added [Start New](skills/start-new/SKILL.md). Use `/grim:start-new` to start a plan. Your agent asks questions to clarify what you want to build.
 - Placed Start New before Lock-In in Everyday Spells and updated the text and illustrated indexes.
 
 ## v1.1.11 (2026-12-09)
