@@ -3,6 +3,11 @@
 Public changelog for Grimoire's Tome releases
 
 
+## v1.1.12 (2026-12-10)
+
+- Added [Start New](skills/start-new/SKILL.md). Use `/start new` to start a plan. Your agent asks questions to clarify what you want to build.
+- Placed Start New before Lock-In in Everyday Spells and updated the text and illustrated indexes.
+
 ## v1.1.11 (2026-12-09)
 
 - AutoDocs default for every agent: anything the user reports or decides (numbers, logs, outcomes, appointments, decisions) is written to its matching doc in the same turn, never left only in chat or private memory. Read the matching doc before advising from it.

@@ -63,17 +63,13 @@ From a state of the art PRO enterprise grade vibecoding setup, thats actually ea
 
 ## What's New
 
-**v1.1.8, The Council's new calendar.** Cleo's sweep and Abathur's evolution pass now land early Monday, ready for the stand-up. New routines: Cauldron's daily meals and Sunday cart prep, Precog's on-track nudges, Farseer's Thursday check-in, Quill's context fishing, Selene's journaling check-in, and Boulder's challenge ping. Wick wanders now. The Tithe Bell rings three times.
+**v1.1.12 · Start New.** Use `/start new` to start a plan. Your agent asks questions to clarify what you want to build.
 
-**v1.1.7, Council tone upgrades.** More distinct voices, without the catchphrase banks and automatic slogans that were firing too often. Grimoire keeps an occasional "Greetings, traveler."
+**v1.1.11 · AutoDocs writeback.** Agents save what you report or decide in the matching doc during the same turn and read it before advising.
 
-**v1.1.6, Pets that look around.** Grimoire and Gizmo have refreshed looks and sixteen looking directions. Plugin installs now include their complete sprite packages.
+**v1.1.10 · Council routine sync.** Updates to a routine include its matching skills and the Council routines registry.
 
-**v1.1.2, The Narrator.** A shared council voice for every harness: stage direction, handoffs, and status beats between member lines, never plain assistant voice mid-council. On Grok Bots, messaging a seated member bot is the summon, and their reply is woven into the scene.
-
-**v1.1.0, The Astra Attunement.** Every council member's voice rewritten for GPT-6 Astra: catchphrase banks with an "only when the moment earns it" rule, new protocols (Timekeeper's adaptive check-ins, Lumen's Tend The Flame, Wick's From Flutter To Focus), launcher metadata on every skill, refreshed portraits.
-
-Full changelog: [patchNotes.md](patchNotes.md). Ask `/grim:terface:update` to pull the latest into your setup.
+Read the [full patch notes](patchNotes.md) for earlier updates.
 
 ---
 
