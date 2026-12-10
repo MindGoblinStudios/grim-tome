@@ -456,6 +456,10 @@ Three starter spells for shaping a new idea, picking up where you left off, and 
 
 Use `/start new` to start a plan. Your agent asks questions to clarify what you want to build.
 
+```text
+/start new <describe what you want to build>
+```
+
 ---
 
 
