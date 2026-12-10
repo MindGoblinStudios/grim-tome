@@ -17,6 +17,6 @@ Every skill in the Tome's README carries a small stat card:
 
 **Requires** — only shown when a skill depends on something you might not have: an API key, a paid service, or a capability you can't just install.
 
-Under each card there's a folding **Examples** section with three ways to cast the skill — plain, with a follow-up prompt, mid-sentence, or comboed with other skills.
+When a skill includes examples, they appear below its card.
 
 Start with the Easy ones and work up. The install (`/grim:terface:install`) asks your familiarity first and calibrates everything to it.
