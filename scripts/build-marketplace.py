@@ -45,7 +45,7 @@ PLUGINS = {
         "logo": "images/expansion-packs-icon-med.png",
         "keywords": ["grimoire", "dev-loop", "skills", "vibecoding"],
         "match": lambda sid: sid.startswith(("grim:terface", "grim:dev", "grim:mem", "grim:media"))
-        or sid in ("grim:lock-in", "grim:polish"),
+        or sid in ("grim:start-new", "grim:lock-in", "grim:polish"),
     },
     "grim-council": {
         "displayName": "The Grim Council",

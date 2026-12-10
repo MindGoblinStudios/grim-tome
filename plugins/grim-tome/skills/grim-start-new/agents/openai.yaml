@@ -1,0 +1,8 @@
+interface:
+  display_name: "grim:start-new"
+  short_description: "Brainstorm a new idea and shape it into a build plan."
+  default_prompt: "Use $grim:start-new to help me brainstorm what to build, explore the experience and artistic direction, and make a plan."
+  icon_small: "./assets/start-new-icon-small.png"
+  icon_large: "./assets/start-new-icon-large.png"
+policy:
+  allow_implicit_invocation: true

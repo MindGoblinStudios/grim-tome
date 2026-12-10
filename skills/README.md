@@ -7,6 +7,7 @@ The skills of Grimoire's Tome. Every folder here is a skill or a family of skill
 - `interface/` — the Grimterface: install, help, and update skills
 - `council/` — council parent, command actions, guilds, and public member roster
 - `dev/` — dev-loop utilities and autodocs
+- `start-new/` — brainstorm a new build and shape its design into a plan (`grim:start-new`)
 - `lock-in/` — top-level reorientation skill (`grim:lock-in`)
 - `polish/` — top-level craft & refinement skill (`grim:polish`)
 - `mem/` — memory & reorientation procedures (chat-log-search, dream-sequence)

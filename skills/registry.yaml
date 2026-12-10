@@ -1,4 +1,6 @@
 entries:
+  - id: grim:start-new
+    path: skills/start-new
   - id: grim:terface:install
     path: skills/terface/install
   - id: grim:terface:help
