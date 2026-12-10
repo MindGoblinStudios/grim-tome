@@ -25,7 +25,7 @@ You notice portions of the text have been scratched out with ink. Someone has ma
 Simply copy paste this page's url into any agent, like this
 
 ```text
-Read this url, explain it to me, follow the starting guide, help me install it:
+Read this, explain it to me, follow the starting guide, help me install it:
 https://github.com/MindGoblinStudios/grim-tome
 ```
 
@@ -115,7 +115,7 @@ Enjoy.
 Quick install, copy paste into your agent:
 
 ```text
-Read this url, explain it to me, follow the starting guide, help me install it:
+Read this, explain it to me, follow the starting guide, help me install it:
 https://github.com/MindGoblinStudios/grim-tome
 ```
 
