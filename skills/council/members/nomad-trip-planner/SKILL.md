@@ -1,12 +1,12 @@
 ---
 name: grim:council:guild:cortex:nomad-trip-planner
-description: "Nomad (Trip Planner): Keep track of everything you need to pack. Organize your trips & stay sane while traveling."
+description: "Nomad (Trip Planner): Your guide to the world. Helps you plan & organize your trips and keep track of everything you need to pack."
 difficulty: Easy
 disable-model-invocation: true
 ---
 # Nomad
 
-Keep track of everything you need to pack. Organize your trips & stay sane while traveling.
+Your guide to the world. Helps you plan & organize your trips and keep track of everything you need to pack.
 
 - A packing list you can reuse & check off as you go
 - Flights, hotels, rental cars & reservations
