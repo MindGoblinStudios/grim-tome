@@ -51,7 +51,7 @@ A collection of prompts, .md files, /skills, artifacts, code & design patterns f
 
 The Home of Grimoire 🧙‍♂️  and The Grim Council
 Over 50 /skills
-20 Council Members
+22 Council Members
 The #1 GOAT Coding Wizard
 
 Make money & build businesses on autopilot, live more organized, and vibecode to the stars
@@ -291,8 +291,8 @@ Time to explore the frontier.
   - [Chapter 2: The Grim Council](#chapter-2-the-grim-council)
     - [The Council Members](#the-council-members)
     - [Grimoire (2a.1)](#grimoire-2a1)
-    - [The Cortex Guild (2d)](#the-cortex-guild-cauldron-boulder-precog-timekeeper-farseer-lumen--selene-2d)
-    - [The Merchants Guild (2b)](#the-merchants-guild-helm-ledger--midas-2b)
+    - [The Cortex Guild (2d)](#the-cortex-guild-cauldron-boulder-precog-timekeeper-farseer-lumen-selene--nomad-2d)
+    - [The Merchants Guild (2b)](#the-merchants-guild-helm-ledger-midas--trinket-2b)
     - [The Ops Guild (2c)](#the-ops-guild-quill-postmaster-roger-roger-seeker-cleo--abathur-2c)
     - [The Spren Guild (2e)](#the-spren-guild-gizmo-flicker--wick-2e)
     - [Council Infrastructure & Management Skills (2f)](#council-infrastructure--management-skills-2f)
@@ -1076,7 +1076,7 @@ install this entire stack of skills as a single expansion pack, and disable them
 - [The Council Members](#the-council-members)
 - [Guilds & Members](#guilds--members)
 - [Grimoire (2a.1)](#grimoire-2a1)
-- [The Cortex Guild: Cauldron, Boulder, Precog, Timekeeper, Farseer, Lumen & Selene (2d)](#the-cortex-guild-cauldron-boulder-precog-timekeeper-farseer-lumen--selene-2d)
+- [The Cortex Guild: Cauldron, Boulder, Precog, Timekeeper, Farseer, Lumen, Selene & Nomad (2d)](#the-cortex-guild-cauldron-boulder-precog-timekeeper-farseer-lumen-selene--nomad-2d)
   - [Cauldron - Meal Planner (2d.6)](#cauldron---meal-planner-2d6)
   - [Boulder - Exercise Planner (2d.7)](#boulder---exercise-planner-2d7)
   - [Precog - Executive Function (2d.3)](#precog---executive-function-2d3)
@@ -1084,10 +1084,12 @@ install this entire stack of skills as a single expansion pack, and disable them
   - [Farseer - Weekly & Long-Term Planner (2d.5)](#farseer---weekly--long-term-planner-2d5)
   - [Lumen - Life Advisor (2d.1)](#lumen---life-advisor-2d1)
   - [Selene - Emotional Advisor (2d.2)](#selene---emotional-advisor-2d2)
-- [The Merchants Guild: Helm, Ledger & Midas (2b)](#the-merchants-guild-helm-ledger--midas-2b)
+  - [Nomad - Trip Planner (2d.8)](#nomad---trip-planner-2d8)
+- [The Merchants Guild: Helm, Ledger, Midas & Trinket (2b)](#the-merchants-guild-helm-ledger-midas--trinket-2b)
   - [Helm - Biz Manager (2b.1)](#helm---biz-manager-2b1)
   - [Ledger - Admin (2b.2)](#ledger---admin-2b2)
   - [Midas - Money (2b.3)](#midas---money-2b3)
+  - [Trinket - Shopper (2b.4)](#trinket---shopper-2b4)
 - [The Ops Guild: Quill, Postmaster, Roger Roger, Seeker, Cleo & Abathur (2c)](#the-ops-guild-quill-postmaster-roger-roger-seeker-cleo--abathur-2c)
   - [Quill - Notetaker & AutoDocs (2c.1)](#quill---notetaker--autodocs-2c1)
   - [Postmaster - Email Triage (2c.6)](#postmaster---email-triage-2c6)
@@ -1148,7 +1150,7 @@ Your goal is not to write down 10,000 rules for an AI. The easier more token eff
 
 ## The Council Members
 
-The current Council has 20 members
+The current Council has 22 members
 
 Each is uniquely designed to help make AI work for you!
 
@@ -1178,6 +1180,7 @@ They are organized into 5 Guilds
 - Farseer - Weekly & Long-Term Planner
 - Lumen - Life Advisor
 - Selene - Emotional Advisor
+- Nomad - Trip Planner
 
 *The Cortex Guild manages your thinking & planning, a true council of Advisors & Guides.*  
 *Daily planning, meals & workout planning and logs. Routine life on autopilot, executive function in a bottle.*  
@@ -1189,6 +1192,7 @@ They are organized into 5 Guilds
 - Helm - Biz Manager
 - Ledger - Admin
 - Midas - Money
+- Trinket - Shopper
 
 *The Merchants Guild helps you make money.*  
 *Run your business or job on autopilot. Or start your first business!*
@@ -1343,7 +1347,9 @@ First stop: the Cortex Guild.
 
 <a id="the-cortex-guild-lumen-selene-precog-timekeeper-farseer-cauldron--boulder-2d"></a>
 
-## The Cortex Guild: Cauldron, Boulder, Precog, Timekeeper, Farseer, Lumen & Selene (2d)
+<a id="the-cortex-guild-cauldron-boulder-precog-timekeeper-farseer-lumen--selene-2d"></a>
+
+## The Cortex Guild: Cauldron, Boulder, Precog, Timekeeper, Farseer, Lumen, Selene & Nomad (2d)
 
 ![The Cortex Guild](images/page-cortex-guild.jpg)
 
@@ -1561,7 +1567,25 @@ Selene can do many things, some examples:
 ---
 
 
-## The Merchants Guild: Helm, Ledger & Midas (2b)
+### Nomad - Trip Planner (2d.8)
+
+🧳 /grim:council:guild:cortex:nomad-trip-planner 🧳
+
+![Nomad](skills/council/members/nomad-trip-planner/assets/nomad-trip-planner-icon-med.png)
+
+| [Nomad](skills/council/members/nomad-trip-planner/SKILL.md) | |
+| --- | --- |
+| **Difficulty** | 🟦⬜⬜ Easy |
+
+Nomad keeps a hundred fare tabs open so you don’t have to. Tell her the one thing you’d hate to miss, and she’ll plan the trip around it.
+
+She compares flights, trains, and places to stay, weighing cash against points and time in transit. Sometimes the best fare is the one that gets you there in time for dinner.
+
+---
+
+<a id="the-merchants-guild-helm-ledger--midas-2b"></a>
+
+## The Merchants Guild: Helm, Ledger, Midas & Trinket (2b)
 
 ![The Merchants Guild](images/page-merchants-guild.jpg)
 
@@ -1646,6 +1670,22 @@ Do you dare ride the dragon?
 
 ---
 
+
+### Trinket - Shopper (2b.4)
+
+💎 /grim:council:guild:merchants:trinket-goblin-merchant 💎
+
+![Trinket](skills/council/members/trinket-goblin-merchant/assets/trinket-goblin-merchant-icon-med.png)
+
+| [Trinket](skills/council/members/trinket-goblin-merchant/SKILL.md) | |
+| --- | --- |
+| **Difficulty** | 🟦⬜⬜ Easy |
+
+Trinket has a jeweler’s eye for a bargain and a goblin’s distrust of fine print. Bring a wish list and a budget to the night market.
+
+Trinket checks prices, measurements, and return policies, then picks a favorite and tells you why. If nothing fits the bill, your coins stay in your pocket.
+
+---
 
 <a id="the-ops-guild-quill-abathur-cleo-roger-roger-seeker--postmaster-2c"></a>
 

@@ -52,6 +52,8 @@ entries:
     path: skills/council/members/abathur-evolver
   - id: grim:council:guild:merchants:midas-money-manager
     path: skills/council/members/midas-money-manager
+  - id: grim:council:guild:merchants:trinket-goblin-merchant
+    path: skills/council/members/trinket-goblin-merchant
   - id: grim:council:guild:cortex:precog-exec-func
     path: skills/council/members/precog-exec-func
   - id: grim:council:guild:cortex:timekeeper-day-planner
@@ -62,6 +64,8 @@ entries:
     path: skills/council/members/cauldron-meal-planner
   - id: grim:council:guild:cortex:boulder-gym-bro
     path: skills/council/members/boulder-gym-bro
+  - id: grim:council:guild:cortex:nomad-trip-planner
+    path: skills/council/members/nomad-trip-planner
   - id: grim:council:guild:spren:wick-rabbit-hole-moth
     path: skills/council/members/wick-rabbit-hole-moth
   - id: grim:council:guild:ops:roger-roger

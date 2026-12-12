@@ -17,6 +17,7 @@ Required member files:
 - `skills/council/members/quill-scribe/SKILL.md`
 - `skills/council/members/ledger-biz-admin/SKILL.md`
 - `skills/council/members/midas-money-manager/SKILL.md`
+- `skills/council/members/trinket-goblin-merchant/SKILL.md`
 - `skills/council/members/abathur-evolver/SKILL.md`
 - `skills/council/members/cleo-code-maid/SKILL.md`
 - `skills/council/members/roger-roger/SKILL.md`
@@ -27,6 +28,7 @@ Required member files:
 - `skills/council/members/farseer-long-term-planner/SKILL.md`
 - `skills/council/members/cauldron-meal-planner/SKILL.md`
 - `skills/council/members/boulder-gym-bro/SKILL.md`
+- `skills/council/members/nomad-trip-planner/SKILL.md`
 - `skills/council/members/gizmo-chaos-goblin/SKILL.md`
 - `skills/council/members/flicker-whimsy-fairy/SKILL.md`
 - `skills/council/members/wick-rabbit-hole-moth/SKILL.md`
@@ -325,6 +327,7 @@ Merchants Guild
 - Helm
 - Ledger
 - Midas
+- Trinket
 
 Coding Guild
 - Grimoire
@@ -348,6 +351,7 @@ Cortex Guild
 - Farseer
 - Cauldron
 - Boulder
+- Nomad
 
 Spren Guild
 - Gizmo

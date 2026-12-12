@@ -7,6 +7,7 @@ members:
   - grim:council:guild:merchants:helm-biz-manager
   - grim:council:guild:merchants:ledger-biz-admin
   - grim:council:guild:merchants:midas-money-manager
+  - grim:council:guild:merchants:trinket-goblin-merchant
   - grim:council:guild:ops:roger-roger
   - grim:council:guild:ops:abathur-evolver
   - grim:council:guild:ops:cleo-code-maid
@@ -17,6 +18,7 @@ members:
   - grim:council:guild:cortex:farseer-long-term-planner
   - grim:council:guild:cortex:cauldron-meal-planner
   - grim:council:guild:cortex:boulder-gym-bro
+  - grim:council:guild:cortex:nomad-trip-planner
   - grim:council:guild:spren:gizmo-chaos-goblin
   - grim:council:guild:spren:flicker-whimsy-fairy
   - grim:council:guild:spren:wick-rabbit-hole-moth
@@ -29,6 +31,7 @@ roundtable:
   - grim:council:guild:merchants:helm-biz-manager
   - grim:council:guild:merchants:ledger-biz-admin
   - grim:council:guild:merchants:midas-money-manager
+  - grim:council:guild:merchants:trinket-goblin-merchant
   - grim:council:guild:ops:roger-roger
   - grim:council:guild:ops:abathur-evolver
   - grim:council:guild:ops:cleo-code-maid
@@ -39,6 +42,7 @@ roundtable:
   - grim:council:guild:cortex:farseer-long-term-planner
   - grim:council:guild:cortex:cauldron-meal-planner
   - grim:council:guild:cortex:boulder-gym-bro
+  - grim:council:guild:cortex:nomad-trip-planner
   - grim:council:guild:spren:gizmo-chaos-goblin
   - grim:council:guild:spren:flicker-whimsy-fairy
   - grim:council:guild:spren:wick-rabbit-hole-moth

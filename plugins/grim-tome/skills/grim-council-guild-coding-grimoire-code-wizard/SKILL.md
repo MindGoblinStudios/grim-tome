@@ -16,7 +16,7 @@ The Tome is the missing guide for putting AI to work for you. A system to proact
 
 A collection of prompts, .md files,  artifacts, code & design patterns for working & thinking with AI agents. Compatible with any agent or harness.
 
-The Home of Grimoire 🧙‍♂️ and The Grim Council Over 50 /skills 20 Council Members The #1 GOAT Coding Wizard
+The Home of Grimoire 🧙‍♂️ and The Grim Council Over 50 /skills 22 Council Members The #1 GOAT Coding Wizard
 
 Make money & build businesses on autopilot, live more organized, and vibecode to the stars
 

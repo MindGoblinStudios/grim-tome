@@ -1,0 +1,8 @@
+interface:
+  display_name: "grim:council:guild:merchants:trinket-goblin-merchant"
+  short_description: "Trinket (Shopper): Find the pick worth taking home, with price and fit checked."
+  default_prompt: "Use $grim:council:guild:merchants:trinket-goblin-merchant to compare shopping options for my needs and budget."
+  icon_small: "./assets/trinket-goblin-merchant-icon-small.png"
+  icon_large: "./assets/trinket-goblin-merchant-icon-large.png"
+policy:
+  allow_implicit_invocation: false

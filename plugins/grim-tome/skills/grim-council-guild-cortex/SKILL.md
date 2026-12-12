@@ -13,6 +13,7 @@ disable-model-invocation: true
 - Farseer / Farseer: `skills/council/members/farseer-long-term-planner/SKILL.md`
 - Cauldron / Meal Planner: `skills/council/members/cauldron-meal-planner/SKILL.md`
 - Boulder / Gym Bro: `skills/council/members/boulder-gym-bro/SKILL.md`
+- Nomad / Trip Planner: `skills/council/members/nomad-trip-planner/SKILL.md`
 
 ## Workflow
 1. Read `skills/council/council/SKILL.md` for more information on guilds and the council

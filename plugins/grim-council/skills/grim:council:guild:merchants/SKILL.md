@@ -9,6 +9,7 @@ disable-model-invocation: true
 - Helm / Biz Manager: `skills/council/members/helm-biz-manager/SKILL.md`
 - Ledger / Biz Admin: `skills/council/members/ledger-biz-admin/SKILL.md`
 - Midas / Money Manager: `skills/council/members/midas-money-manager/SKILL.md`
+- Trinket / Shopper: `skills/council/members/trinket-goblin-merchant/SKILL.md`
 
 ## Workflow
 1. Read `skills/council/council/SKILL.md` for more information on guilds and the council

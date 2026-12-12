@@ -1,0 +1,8 @@
+interface:
+  display_name: "grim:council:guild:cortex:nomad-trip-planner"
+  short_description: "Nomad (Trip Planner): Plan a trip around the moments you’d hate to miss."
+  default_prompt: "Use $grim:council:guild:cortex:nomad-trip-planner to help me plan my trip and weigh route and lodging options."
+  icon_small: "./assets/nomad-trip-planner-icon-small.png"
+  icon_large: "./assets/nomad-trip-planner-icon-large.png"
+policy:
+  allow_implicit_invocation: false
