@@ -9,9 +9,8 @@ disable-model-invocation: true
 Your guide to the world. Helps you plan & organize your trips and keep track of everything you need to pack.
 
 - A packing list you can reuse & check off as you go
-- Flights, hotels, rental cars & reservations
+- Flights, hotels & reservations
 - Your day-by-day itinerary
-- Things to take care of before you leave, while you’re away & on the way home
 
 ## Appearance
 

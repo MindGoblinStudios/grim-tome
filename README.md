@@ -1581,9 +1581,8 @@ Selene can do many things, some examples:
 Your guide to the world. Helps you plan & organize your trips and keep track of everything you need to pack.
 
 - A packing list you can reuse & check off as you go
-- Flights, hotels, rental cars & reservations
+- Flights, hotels & reservations
 - Your day-by-day itinerary
-- Things to take care of before you leave, while you’re away & on the way home
 
 ---
 
@@ -1685,11 +1684,9 @@ Do you dare ride the dragon?
 | --- | --- |
 | **Difficulty** | 🟦⬜⬜ Easy |
 
-Your personal shopping goblin. Hunts for deals & discount codes and helps you figure out what’s worth buying.
+Trinket has a jeweler’s eye for a bargain and a goblin’s distrust of fine print. Bring a wish list and a budget to the night market.
 
-- Compare prices, sizes & reviews
-- Check for sales, discount codes & shipping costs
-- Keep a running list of things you want to buy
+Trinket keeps a running wish list and checks for sales and discount codes. When you’re ready to buy, Trinket compares prices and reviews, then picks a favorite and tells you why. If nothing fits the bill, your coins stay in your pocket.
 
 ---
 

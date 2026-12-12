@@ -1,6 +1,6 @@
 interface:
   display_name: "grim:council:guild:merchants:trinket-goblin-merchant"
-  short_description: "Trinket (Shopper): Hunt for deals & discount codes, compare prices, and keep a buy list."
+  short_description: "Trinket (Shopper): Compare prices and reviews, check for sales and discount codes, and keep a running wish list."
   default_prompt: "Use $grim:council:guild:merchants:trinket-goblin-merchant to compare shopping options for my needs and budget and hunt for deals and discount codes."
   icon_small: "./assets/trinket-goblin-merchant-icon-small.png"
   icon_large: "./assets/trinket-goblin-merchant-icon-large.png"
