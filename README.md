@@ -63,6 +63,8 @@ From a state of the art PRO enterprise grade vibecoding setup, thats actually ea
 
 ## What's New
 
+**v1.1.13 · Two new Council members.** Plan your next trip with [Nomad](#nomad---trip-planner-2d8) or hunt for a bargain with [Trinket](#trinket---shopper-2b4).
+
 **v1.1.12 · Start New.** Use `/grim:start-new` to start a plan. Your agent asks questions to clarify what you want to build.
 
 **v1.1.11 · AutoDocs writeback.** Agents save what you report or decide in the matching doc during the same turn and read it before advising.
@@ -269,7 +271,7 @@ Time to explore the frontier.
 
 ![Table of Contents, page one](images/01b-toc-page-1-start-new.jpg)
 
-![Table of Contents, page two](images/01c-toc-page-2-cortex-first.jpg)
+![Table of Contents, page two, including Nomad in Cortex and Trinket in Merchants](images/01c-toc-page-2-cortex-first.jpg)
 
 - Intro
   - [Quick Install](#quick-install)

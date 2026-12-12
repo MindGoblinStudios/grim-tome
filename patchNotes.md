@@ -3,6 +3,12 @@
 Public changelog for Grimoire's Tome releases
 
 
+## v1.1.13 (2026-12-11)
+
+- [Nomad, Trip Planner](README.md#nomad---trip-planner-2d8) joins the Cortex Guild. Tell her the one thing you’d hate to miss and she’ll plan around it, comparing routes, stays, fares, and points.
+- [Trinket, Shopper](README.md#trinket---shopper-2b4) joins the Merchants Guild. Bring a wish list and a budget. This night-market goblin checks the fit, the price, and the fine print before picking a favorite.
+- Updated the portraits, illustrated contents, and Council roster. The public Council now has 22 members.
+
 ## v1.1.12 (2026-12-10)
 
 - Added [Start New](skills/start-new/SKILL.md). Use `/grim:start-new` to start a plan. Your agent asks questions to clarify what you want to build.
