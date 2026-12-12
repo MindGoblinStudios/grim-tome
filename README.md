@@ -1578,9 +1578,9 @@ Selene can do many things, some examples:
 | --- | --- |
 | **Difficulty** | 🟦⬜⬜ Easy |
 
-Nomad keeps a hundred fare tabs open so you don’t have to. Tell her the one thing you’d hate to miss, and she’ll plan the trip around it.
+Nomad keeps your trips organized. She maintains a reusable packing list and tracks what you need to do before you leave and while you’re away.
 
-She compares flights, trains, and places to stay, weighing cash against points and time in transit. Sometimes the best fare is the one that gets you there in time for dinner.
+She tailors your list to the weather, your plans, and the bags you’re bringing. From checking in for your flight to grabbing the charger by the hotel bed, she helps you remember the little things.
 
 ---
 
