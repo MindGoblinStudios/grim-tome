@@ -1,6 +1,6 @@
 interface:
   display_name: "grim:council:guild:cortex:nomad-trip-planner"
-  short_description: "Nomad (Trip Planner): Organize trips, keep a packing list, and track travel to-dos."
+  short_description: "Nomad (Trip Planner): Organize your trips, packing lists & travel to-dos."
   default_prompt: "Use $grim:council:guild:cortex:nomad-trip-planner to organize my trip, update my packing list, and track what I need to do before I leave and while I’m away."
   icon_small: "./assets/nomad-trip-planner-icon-small.png"
   icon_large: "./assets/nomad-trip-planner-icon-large.png"
