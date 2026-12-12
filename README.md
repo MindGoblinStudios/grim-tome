@@ -316,7 +316,6 @@ Time to explore the frontier.
   - [Become a Grim Council Patron (monthly)](#become-a-grim-council-patron-monthly)
   - [Sponsor on GitHub](#sponsor-on-github)
   - [The Tip Jar](#the-tip-jar)
-  - [Tribute Leaderboard (Top 100)](#tribute-leaderboard-top-100)
 - [License](#license)
 
 ---
@@ -2731,23 +2730,6 @@ Any amount, any time. Every coin counts.
 ![Tip Jar](images/tribute/tip-jar.jpg)
 
 **[Tip Jar — any amount](https://donate.stripe.com/8wM7sIaUCa12400145)**
-
-─── 🏆 ✦ 🏆 ───
-
-### Tribute Leaderboard (Top 100)
-
-![Tribute Leaderboard](images/tribute/leaderboard.jpg)
-
-The most generous patrons of the Tome, inscribed for as long as the Tome endures.
-
-
-| Seats  | Tier                    | Patrons                                                                   |
-| ------ | ----------------------- | ------------------------------------------------------------------------- |
-| 1–10   | 👑 The High Table       | *All ten seats stand empty. The first name inscribed will be remembered.* |
-| 11–25  | 🥇 The Merchant Princes | *Unclaimed.*                                                              |
-| 26–50  | 🥈 The Lords & Ladies   | *Unclaimed.*                                                              |
-| 51–100 | 🥉 The Courtiers        | *Unclaimed.*                                                              |
-
 
 ## License
 
