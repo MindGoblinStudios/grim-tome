@@ -3,6 +3,11 @@
 Public changelog for Grimoire's Tome releases
 
 
+## v1.1.14 (2026-12-14)
+
+- [Medic, Healer](README.md#medic---healer-2c7) joins the Ops Guild. Medic looks back at what went wrong and suggests one small change to your instructions so it doesn’t happen again.
+- The public Council now has 23 members, including Nomad.
+
 ## v1.1.13 (2026-12-11)
 
 - [Nomad, Trip Planner](README.md#nomad---trip-planner-2d8) joins the Cortex Guild. Tell her the one thing you’d hate to miss and she’ll plan around it, comparing routes, stays, fares, and points.

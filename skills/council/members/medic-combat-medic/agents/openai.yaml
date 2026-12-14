@@ -1,0 +1,8 @@
+interface:
+  display_name: "grim:council:guild:ops:medic-combat-medic"
+  short_description: "Medic (Healer): Find recurring mistakes and propose one fix."
+  default_prompt: "Use $grim:council:guild:ops:medic-combat-medic to look at what went wrong and suggest one change to prevent it happening again."
+  icon_small: "./assets/medic-combat-medic-icon-small.png"
+  icon_large: "./assets/medic-combat-medic-icon-large.png"
+policy:
+  allow_implicit_invocation: false

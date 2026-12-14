@@ -12,6 +12,7 @@ disable-model-invocation: true
 - Roger Roger / Glue Bot: `skills/council/members/roger-roger/SKILL.md`
 - Seeker / Researcher: `skills/council/members/seeker-researcher/SKILL.md`
 - Postmaster / Email Triage: `skills/council/members/postmaster-email-triage/SKILL.md`
+- Medic / Healer: `skills/council/members/medic-combat-medic/SKILL.md`
 
 ## Roles
 - Quill preserves understanding: distilled lessons, resolved context gaps, and accurate, retrievable memory.
@@ -20,6 +21,7 @@ disable-model-invocation: true
 - Roger Roger is the catch-all for overlooked work: miscellaneous requests, odd jobs, and useful things nobody else is focusing on.
 - Seeker brings selective research: worthwhile findings and the evidence behind them.
 - Postmaster triages email: messages that need attention, waiting replies, and proposed cleanup.
+- Medic spots repeated mistakes and proposes one change to prevent the next occurrence.
 
 The same file may involve several perspectives. Select members by the decision needed; keep the cast contextual.
 

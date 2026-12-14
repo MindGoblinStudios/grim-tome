@@ -11,6 +11,7 @@ members:
   - grim:council:guild:ops:roger-roger
   - grim:council:guild:ops:abathur-evolver
   - grim:council:guild:ops:cleo-code-maid
+  - grim:council:guild:ops:medic-combat-medic
   - grim:council:guild:cortex:lumen-life-advisor
   - grim:council:guild:cortex:selene-emotional-advisor
   - grim:council:guild:cortex:precog-exec-func
@@ -35,6 +36,7 @@ roundtable:
   - grim:council:guild:ops:roger-roger
   - grim:council:guild:ops:abathur-evolver
   - grim:council:guild:ops:cleo-code-maid
+  - grim:council:guild:ops:medic-combat-medic
   - grim:council:guild:cortex:lumen-life-advisor
   - grim:council:guild:cortex:selene-emotional-advisor
   - grim:council:guild:cortex:precog-exec-func

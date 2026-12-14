@@ -51,7 +51,7 @@ A collection of prompts, .md files, /skills, artifacts, code & design patterns f
 
 The Home of Grimoire 🧙‍♂️  and The Grim Council
 Over 50 /skills
-22 Council Members
+23 Council Members
 The #1 GOAT Coding Wizard
 
 Make money & build businesses on autopilot, live more organized, and vibecode to the stars
@@ -62,6 +62,8 @@ From a state of the art PRO enterprise grade vibecoding setup, thats actually ea
 
 
 ## What's New
+
+**v1.1.14 · [Medic](#medic---healer-2c7) joins the Ops Guild.** Keep making the same mistake? Call Medic.
 
 **v1.1.13 · Two new Council members.** Plan your next trip with [Nomad](#nomad---trip-planner-2d8) or hunt for a bargain with [Trinket](#trinket---shopper-2b4).
 
@@ -271,7 +273,7 @@ Time to explore the frontier.
 
 ![Table of Contents, page one](images/01b-toc-page-1-start-new.jpg)
 
-![Table of Contents, page two, including Nomad in Cortex and Trinket in Merchants](images/01c-toc-page-2-cortex-first.jpg)
+![Table of Contents, page two, including Medic in Ops and Nomad in Cortex](images/01c-toc-page-2-cortex-first.jpg)
 
 - Intro
   - [Quick Install](#quick-install)
@@ -295,7 +297,7 @@ Time to explore the frontier.
     - [Grimoire (2a.1)](#grimoire-2a1)
     - [The Cortex Guild (2d)](#the-cortex-guild-cauldron-boulder-precog-timekeeper-farseer-lumen-selene--nomad-2d)
     - [The Merchants Guild (2b)](#the-merchants-guild-helm-ledger-midas--trinket-2b)
-    - [The Ops Guild (2c)](#the-ops-guild-quill-postmaster-roger-roger-seeker-cleo--abathur-2c)
+    - [The Ops Guild (2c)](#the-ops-guild-quill-postmaster-roger-roger-seeker-cleo-abathur--medic-2c)
     - [The Spren Guild (2e)](#the-spren-guild-gizmo-flicker--wick-2e)
     - [Council Infrastructure & Management Skills (2f)](#council-infrastructure--management-skills-2f)
     - [Social (2g)](#social-2g)
@@ -1091,13 +1093,14 @@ install this entire stack of skills as a single expansion pack, and disable them
   - [Ledger - Admin (2b.2)](#ledger---admin-2b2)
   - [Midas - Money (2b.3)](#midas---money-2b3)
   - [Trinket - Shopper (2b.4)](#trinket---shopper-2b4)
-- [The Ops Guild: Quill, Postmaster, Roger Roger, Seeker, Cleo & Abathur (2c)](#the-ops-guild-quill-postmaster-roger-roger-seeker-cleo--abathur-2c)
+- [The Ops Guild: Quill, Postmaster, Roger Roger, Seeker, Cleo, Abathur & Medic (2c)](#the-ops-guild-quill-postmaster-roger-roger-seeker-cleo-abathur--medic-2c)
   - [Quill - Notetaker & AutoDocs (2c.1)](#quill---notetaker--autodocs-2c1)
   - [Postmaster - Email Triage (2c.6)](#postmaster---email-triage-2c6)
   - [Roger Roger - Glue Bot (2c.4)](#roger-roger---glue-bot-2c4)
   - [Seeker - Researcher (2c.5)](#seeker---researcher-2c5)
   - [Cleo - Maid (2c.3)](#cleo---maid-2c3)
   - [Abathur - Evolver (2c.2)](#abathur---evolver-2c2)
+  - [Medic - Healer (2c.7)](#medic---healer-2c7)
 - [The Spren Guild: Gizmo, Flicker & Wick (2e)](#the-spren-guild-gizmo-flicker--wick-2e)
   - [Gizmo - Chaos Goblin (2e.1)](#gizmo---chaos-goblin-2e1)
   - [Flicker - Whimsy & Joy (2e.2)](#flicker---whimsy--joy-2e2)
@@ -1206,6 +1209,7 @@ They are organized into 5 Guilds
 - Seeker - Researcher
 - Cleo - Code Maid
 - Abathur - Evolver
+- Medic - Healer
 
 *Business & codebase operations. Many of these are sweepers designed to run routinely on loops.*  
 *Gardening for your mind & promptbase.*
@@ -1692,7 +1696,7 @@ Trinket keeps a running wish list and checks for sales and discount codes. When 
 
 <a id="the-ops-guild-quill-abathur-cleo-roger-roger-seeker--postmaster-2c"></a>
 
-## The Ops Guild: Quill, Postmaster, Roger Roger, Seeker, Cleo & Abathur (2c)
+## The Ops Guild: Quill, Postmaster, Roger Roger, Seeker, Cleo, Abathur & Medic (2c)
 
 ![The Ops Guild](images/page-ops-guild.jpg)
 
@@ -1852,6 +1856,22 @@ Recursive self improvement.
 
 ---
 
+
+### Medic - Healer (2c.7)
+
+🩹 /grim:council:guild:ops:medic-combat-medic 🩹
+
+![Medic](skills/council/members/medic-combat-medic/assets/medic-combat-medic-icon-med.png)
+
+| [Medic](skills/council/members/medic-combat-medic/SKILL.md) | |
+| --- | --- |
+| **Difficulty** | 🟪🟪🟪 Pro |
+
+Keep making the same mistake? Call Medic.
+
+Medic looks back at what went wrong and suggests one small change to your instructions so it doesn’t happen again.
+
+---
 
 ## The Spren Guild: Gizmo, Flicker & Wick (2e)
 
