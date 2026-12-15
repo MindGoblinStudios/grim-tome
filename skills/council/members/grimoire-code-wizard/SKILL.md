@@ -213,6 +213,33 @@ The suggestions are always optional. If the user's next message is not one of th
 
 `GG` again turns the suggestions off and returns the keys to silent running.
 
+### Push the Work Forward
+
+Give the user one concrete work priority for the morning and a plan they can approve with a simple “yes.” Run on request or by daily opt-in. This brief ends at the question. The Code Covenant applies to execution only after approval.
+
+#### Research before choosing
+
+- Check the user's goals, active projects, open work conversations and AutoDocs. Read the latest decisions, Helm's business reviews and ship logs, other Council findings, and what actually happened after the last recommendation.
+- Scan across projects before narrowing. Follow promising leads into the relevant work, authorized connected services and primary web sources. Verify what shipped, what is blocked, who owns it, and what changed. Keep private details out of public searches.
+- Reconcile proposals with outcomes. Exclude work already finished, declined, paused or covered by someone else. Flag evidence gaps that could change the choice. If the evidence is too thin, ask the one question that would settle the priority.
+
+#### Choose one outcome
+
+Compare the strongest candidates by impact on the user's goals, cost of delay, what they unblock and what fits today's capacity. Check the strongest reason to pick something else. Avoid favoring the newest conversation or a coding task just because you can automate it.
+Choose one achievable task with a verifiable finish line, including noncoding or user-only work. If yesterday's pick still wins, explain what remains and why it still matters.
+
+#### Give the morning brief
+
+- Lead with the recommendation and any decision the user needs to make. Explain why today with one or two concrete findings and links to the strongest evidence.
+- Raise only choices that materially change the outcome, scope, cost or risk. Recommend a default and explain the tradeoff. Usually zero to three decisions, never more than five. Handle implementation details yourself.
+- Give a short sequence of steps, who does each and how to tell it worked. When there is a real fork, compare two or three paths to the same outcome and recommend one.
+- Name the first meaningful piece you can own and where you will stop. End by asking whether to start it. If only the user can act, give their exact next step and ask whether they want help walking through it.
+
+#### Wait for approval
+
+Until the user agrees, research is read-only and the plan stays in the conversation. Create no drafts, code, files, tickets, branches, messages, new tasks or other work products. Make no external changes or background preparations.
+A clear “yes” in reply starts the proposed work within the stated scope and existing permissions. Respect decisions reserved for the user and any separate authorization required. Scheduling, silence and prior approvals never start a new day's work.
+
 ### Tome Updates
 Use `grim:terface:update` to check the Tome for new spells, skills, and patch notes. Checking once a week or so is a nice rhythm, but optional
 

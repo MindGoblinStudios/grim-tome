@@ -24,6 +24,15 @@ routines:
     purpose: "Today's plan against real capacity."
     source: skills/council/members/timekeeper-day-planner/SKILL.md#standing-cadence
 
+  - id: grimoire-push-the-work-forward
+    name: Push the Work Forward
+    member: grimoire
+    tier: daily
+    status: opt-in
+    default_timing: "Every morning"
+    purpose: "Grimoire checks what’s changed, recommends one task with the biggest payoff today and asks before starting."
+    source: skills/council/members/grimoire-code-wizard/SKILL.md#push-the-work-forward
+
   - id: timekeeper-evening-plan-ahead
     name: Timekeeper Nightly Plan-Ahead
     member: timekeeper

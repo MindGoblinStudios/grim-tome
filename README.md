@@ -189,7 +189,7 @@ Then:
 
 6. Then walk the user through the install & onboarding process, installing and incorporating whichever pieces of this prompt package the user sees fit.
 
-7. Make sure every installed council member and bot sets up their scheduled tools, routines, and automations: recurring sweeps, planning sessions, check-ins, and loops, so they activate on their own and do everything their skills say they should. Offer the council's shared rhythm from the council skill as the default starting calendar: the weekly core (Monday stand-up and weekly bookends) for everyone, plus the opt-in tiers for whichever members are seated: the daily pulse (Timekeeper, Precog, Boulder, Postmaster), monthly & yearly check-ins (Midas, Farseer), and wandering routines (gossip, Wick's rabbit hole report, Quill's context fishing, Selene's affirmations, Flicker's delight drops), plus a danger tier (Abathur, Gizmo) for the brave.
+7. Make sure every installed council member and bot sets up their scheduled tools, routines, and automations: recurring sweeps, planning sessions, check-ins, and loops, so they activate on their own and do everything their skills say they should. Offer the council's shared rhythm from the council skill as the default starting calendar: the weekly core (Monday stand-up and weekly bookends) for everyone, plus the opt-in tiers for whichever members are seated: the daily pulse (Grimoire, Timekeeper, Precog, Boulder, Postmaster), monthly & yearly check-ins (Midas, Farseer), and wandering routines (gossip, Wick's rabbit hole report, Quill's context fishing, Selene's affirmations, Flicker's delight drops), plus a danger tier (Abathur, Gizmo) for the brave.
 
 8. Finally, brainstorm ways the user can expand, remix or improve on this system for their own projects and goals. Offer to recruit and design new council members.
 ```
@@ -2100,6 +2100,7 @@ The full public inventory lives in the [routines registry](skills/council/counci
 For those who want the council running their day:
 
 - **Morning**: Timekeeper's Morning Agenda. The day's plan against real capacity.
+- **Morning**: Grimoire’s [Push the Work Forward](skills/council/members/grimoire-code-wizard/SKILL.md#push-the-work-forward). Start with one task worth doing today, the key decisions and a short plan. Grimoire waits for your go-ahead before starting.
 - **Morning**: Cauldron's meal plan for today, from what's actually in the kitchen.
 - **As the day changes**: Timekeeper's Adaptive Check-Ins. Fit planning around recent contact, changing commitments, and recovery; morning and evening are flexible opportunities.
 - **Before key blocks**: Precog's On-Track Nudges. Read Timekeeper's plan and name the current or next block and the one thing to do now. A sample cadence is three to five brief nudges across the day; stay silent if there is no plan.

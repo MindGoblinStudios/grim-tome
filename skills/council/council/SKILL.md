@@ -374,6 +374,7 @@ Recommend the weekly core to everyone at install. Offer the daily, monthly & yea
 The daily pulse (opt-in, the heartbeat for people who want the council running their day):
 - Adaptive: Timekeeper fits planning check-ins around recent contact, changing commitments, and recovery. Morning and evening are flexible opportunities; see his Adaptive Check-Ins protocol.
 - Morning: Timekeeper's morning agenda, the day's plan against real capacity.
+- Each morning, Grimoire’s **Push the Work Forward** recommends one work priority using current evidence, highlights decisions and proposes a plan. Wait for the user’s go-ahead before starting.
 - Morning: Boulder's daily movement plan, even on rest days. A ten minute walk is a plan.
 - Morning: Cauldron's meal plan for today, built from the active plan, inventory, and leftovers.
 - Through the day (opt-in): Precog's On-Track Nudges. After the morning agenda, a few short pings placed just before key blocks, each naming the block and the one thing to do now. Silent if there is no plan.
