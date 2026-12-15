@@ -133,7 +133,7 @@ routines:
     member: abathur
     tier: weekly
     status: danger
-    default_timing: "Early Monday, overnight after Cleo's sweep and before the Weekly Council Meeting"
+    default_timing: "Twice a month, on the 1st and 3rd Monday (day of month 1-7 or 15-21); early Monday, overnight after Cleo's sweep and before the Weekly Council Meeting"
     purpose: "One small, measured improvement to how the system learns, ready for the Monday meeting. Report only unless authorized."
     source: skills/council/members/abathur-evolver/SKILL.md#evolution-routine
     aliases: [ abathur-friday-evolution ] # former Friday-after-ship's-log slot

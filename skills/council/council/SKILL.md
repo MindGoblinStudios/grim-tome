@@ -406,7 +406,7 @@ Wandering (opt-in, random times):
 - Quill's Context Fishing: a few evenings a week, at most three targeted questions about missing, stale, or unknown context in the docs and memory. Answers go through the normal memory and docs path. Separate from the dream sequence.
 
 Danger (opt-in only, high difficulty; warn the user before scheduling these):
-- Early Monday, overnight after Cleo's sweep and before the meeting: Abathur's Evolution Routine. Read the dream sequence and last Friday's ship's log, revisit the last experiment, then propose a small change to how the system learns and improves itself, ready for the meeting. Keep demonstrated wins; apply only within explicit user authorization.
+- Twice a month, on the 1st and 3rd Monday, early Monday overnight after Cleo's sweep and before the meeting: Abathur's Evolution Routine. Read the dream sequence and last Friday's ship's log, revisit the last experiment, then propose a small change to how the system learns and improves itself, ready for the meeting. Keep demonstrated wins; apply only within explicit user authorization.
 - Wandering: Gizmo's Wild Card (wandering idea). At random, Gizmo drops a live idea: a weird reframe of something stuck, a dare-sized experiment, a rule to break on purpose, a third option nobody asked for. Never a card draw, deck, tarot, or prop. One idea, then he scampers.
 
 ### Weekly Council Meeting (Monday)
