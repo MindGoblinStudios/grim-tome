@@ -78,7 +78,7 @@ routines:
     tier: daily
     status: opt-in
     default_timing: "Morning"
-    purpose: "Today's meals from the active plan, inventory, and leftovers."
+    purpose: "Today's meals from the active plan, inventory, leftovers, and the weekly grocery list."
     source: skills/council/members/cauldron-meal-planner/SKILL.md#daily-meal-check-ins
 
   - id: cauldron-evening-meal-check-in
@@ -87,7 +87,7 @@ routines:
     tier: daily
     status: opt-in
     default_timing: "Evening"
-    purpose: "What landed today, a protein note, and tomorrow's default. No guilt recap."
+    purpose: "What landed today, a protein note, and tomorrow's default. No guilt recap. Checks the weekly grocery list for staples: finished staples are restocked by the weekly build, and non-staples the user wants again go under Extras."
     source: skills/council/members/cauldron-meal-planner/SKILL.md#daily-meal-check-ins
 
   - id: postmaster-inbox-watch
@@ -115,7 +115,7 @@ routines:
     tier: weekly
     status: opt-in
     default_timing: "Sunday evening"
-    purpose: "Autopilot weekly review, next week's plan, and grocery cart, so the user's only job is checking out. Never places the order or hands a pick back. Quantities sized from recent actual use, user corrections saved as standing-order rules, and a stock check only when an unknown count would change the cart."
+    purpose: "Autopilot weekly review, next week's plan, and grocery cart, so the user's only job is checking out. Never places the order or hands a pick back. Quantities sized from recent actual use, user corrections saved as rules in the weekly grocery list, and a stock check only when an unknown count would change the cart."
     source: skills/council/members/cauldron-meal-planner/SKILL.md#weekly-meal-plan
 
   - id: cleo-monday-sweep

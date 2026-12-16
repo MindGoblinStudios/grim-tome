@@ -2,7 +2,7 @@
 
 What's in the kitchen. Agents check here before writing grocery lists or meal plans.
 
-- `grocery-list.md` — the ongoing list for the next shop
+- `weekly-grocery-list.md` — the default weekly order, extras, and this week's cart
 - `pantry.md` · `fridge.md` · `freezer.md` — stored food
 - `spice-rack.md` — seasonings, oils, sauces
 - `kitchen-equipment.md` — appliances & cookware
@@ -11,7 +11,7 @@ Keep entries honest: update after shopping and after cooking.
 
 ## Source of Truth
 
-- `grocery-list.md` owns requested items until they are received or removed.
+- `weekly-grocery-list.md` owns the default order and product rules, extras, and this week's cart (requested items until they are received or removed).
 - `pantry.md`, `fridge.md`, `freezer.md`, and `spice-rack.md` own what is currently on hand.
 - `active-meal-plan.md` owns intended meals, not inventory quantities.
 - `docs/personal/recipes/` owns recipes and their cooking notes.
@@ -20,7 +20,7 @@ Keep entries honest: update after shopping and after cooking.
 ## Update Workflow
 
 When groceries are received:
-1. Remove each received item from `grocery-list.md`.
+1. Mark each received item received in `weekly-grocery-list.md` (This Week's Cart).
 2. Add it to the correct inventory file.
 3. Record quantity, acquired/opened date, and printed date when known.
 4. Give perishable or easily forgotten food a practical review date.

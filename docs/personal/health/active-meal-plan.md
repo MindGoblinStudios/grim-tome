@@ -12,7 +12,7 @@ The current week only. Rewritten each week; durable rules live in `meal-playbook
 <!-- The short list for this week; durable restaurant notes live in restaurant-directory.md -->
 
 ## Grocery & Restock
-<!-- What this plan requires; the ongoing shopping list lives in ../food-inventory/grocery-list.md -->
+<!-- What this plan requires; the ongoing shopping list lives in ../food-inventory/weekly-grocery-list.md -->
 
 ## Prep Notes
 <!-- What to cook ahead, what to thaw when -->

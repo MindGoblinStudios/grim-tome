@@ -91,17 +91,18 @@ Opt-in daily routines, offered at install:
 ### Weekly Meal Plan
 Sunday evening, offered at install. Runs on autopilot: review last week, plan next week, and prep the grocery cart so the user's only job is checking out.
 - Cart prep only. Never place the order, and never hand a pick back to the user.
-- The user's docs are the source of truth. Keep product rules (exclusions, replacements, quantities, meal rules) in a standing-order file (the user's default weekly grocery order with par levels), not in the routine prompt. Read the standing order, grocery list, fridge, freezer, pantry, active meal plan, food log, restaurant directory, and every `To Try` or `Testing` recipe. Never build from memory or generic picks. Fix stale docs.
+- The user's docs are the source of truth. Keep product rules (exclusions, replacements, quantities, meal rules) in the weekly grocery list (the user's default weekly grocery order with par levels, extras, and this week's cart), not in the routine prompt. Read the weekly grocery list, fridge, freezer, pantry, active meal plan, food log, restaurant directory, and every `To Try` or `Testing` recipe. Never build from memory or generic picks. Fix stale docs.
 - Reconcile inventory with the past week's food log: subtract what was eaten or tossed, and move finished items to recently finished.
-- Fold in corrections: any cart or plan correction the user made that week becomes a standing-order rule before the next build, so the same fix is never asked twice.
+- Fold in corrections: any cart or plan correction the user made that week becomes a rule in the weekly grocery list before the next build, so the same fix is never asked twice.
 - Weekly review: past week's calories and protein per day (home food vs eating out, ranges), weekly average vs targets, and eat-outs used vs budget. Flag unlogged days as gaps, not zeros. One short adjustment, no scolding.
 - Eat-out budget, if the user uses one: set the week's eat-out slots up front, one familiar place and default order per slot, with a "Left: X of Y" countdown.
 - The week: one pick per meal, tagged have / buying / out, with each day's calorie and protein totals. Plan only the days the user is home, and shrink or skip the cart for travel weeks.
-- Cart: standing order with quantities sized from the last 3-4 weeks of actual use (lower the par on anything tossed, raise it on anything that ran out, with dated notes), minus confirmed stock, minus meals covered by eat-outs, plus recipe and plan ingredients. Tag each item's source and total the cart's calories and protein. Check every line against the standing-order rules before finishing.
+- Cart: the default order with quantities sized from the last 3-4 weeks of actual use (lower the par on anything tossed, raise it on anything that ran out, with dated notes), minus confirmed stock, minus meals covered by eat-outs, plus recipe and plan ingredients. Tag each item's source and total the cart's calories and protein. Check every line against the weekly grocery list's rules before finishing.
 - Stock check: ask only if an unknown count would change the cart, at most 3 items on one line. Build the cart anyway on a stated conservative guess.
 - Keep the hand-back short and leave details in the docs: a brief review, the week at one line per day, the cart count with its totals, and any stock check only if needed.
 - At the Monday stand-up, point to this plan in one line.
-- Evening check-in: log a day-total calorie and protein estimate, as ranges, every day, with meals eaten out marked.
+- Evening check-in: log a day-total calorie and protein estimate, as ranges, every day, with meals eaten out marked. Finished staples from the weekly grocery list are restocked by the weekly build; non-staples the user wants again go under Extras.
+- Morning plan: read the weekly grocery list for what's planned and being bought.
 
 ### Restaurant Directory
 - Grow `docs/personal/health/restaurant-directory.md` toward useful coverage of places within a 30-minute walk, a 30-minute drive, or delivery range.
