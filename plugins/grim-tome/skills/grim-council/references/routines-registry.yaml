@@ -374,7 +374,7 @@ routines:
     default_timing: "A few evenings a week, varied times; no workday pings"
     schedule_type: wandering/self-rescheduling
     schedule_rule: "Each run picks an evening slot 2-4 days out at a varied time; no workday pings."
-    purpose: "At most three targeted questions about missing, stale, TODO, or unknown context in the docs and memory; answers recorded via the normal memory/docs path. Separate from the dream sequence."
+    purpose: "Up to two targeted practical or gap questions about missing, stale, TODO, or unknown context in the docs and memory, plus a third broader question that fits the context but fills in the larger picture of the user's life; skip anything already answered, declined, or clearly being discussed. Ask plainly, without built-in outs like 'skip either one' or 'no pressure'. Answers recorded via the normal memory/docs path. Separate from the dream sequence."
     source: skills/council/members/quill-scribe/SKILL.md#context-fishing-wandering
 
   - id: gizmo-wild-card
