@@ -350,7 +350,8 @@ routines:
     tier: wandering
     status: opt-in
     default_timing: "Every few days"
-    purpose: "One tiny piece of whimsy, then gone."
+    purpose: "Inspire whimsy and a positive mood however Flicker can think of; one spark, then gone."
+    content: "Open-ended: no fixed menu of formats; avoid poems and haiku. Read the last ~8 drops first; each drop must differ from them in format and opening. Land on what the user is into right now. Directions are inspiration, not a rotation: a generated image as Flicker's illusion with a one-line caption; a verified surprising fact or rabbit hole with a link; a tiny absurd story or mock bulletin; a small optional invitation that asks nothing back (60-second game, song link); a specific, honest celebration of something real; something delightfully pointless, like a made-up award. Funny more often than sweet; readable in about 15 seconds. Never asks for anything or assigns a task; no day-job items. Gentle warmth on hard days."
     source: skills/council/members/flicker-whimsy-fairy/SKILL.md#the-delight-drop-wandering
 
   - id: wick-rabbit-hole-report
