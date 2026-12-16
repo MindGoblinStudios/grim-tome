@@ -115,7 +115,7 @@ routines:
     tier: weekly
     status: opt-in
     default_timing: "Sunday evening"
-    purpose: "Review last week, plan next week, and prep the grocery cart. Never places the order."
+    purpose: "Autopilot weekly review, next week's plan, and grocery cart, so the user's only job is checking out. Never places the order or hands a pick back. Quantities sized from recent actual use, user corrections saved as standing-order rules, and a stock check only when an unknown count would change the cart."
     source: skills/council/members/cauldron-meal-planner/SKILL.md#weekly-meal-plan
 
   - id: cleo-monday-sweep
