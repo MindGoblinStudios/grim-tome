@@ -403,7 +403,7 @@ Wandering (opt-in, random times):
 - Selene's Journaling Check-in: every two to three days in waking hours, a soft invitation to jot how the user is feeling. No follow-up if ignored.
 - Flicker's Delight Drop: every few days, one tiny piece of whimsy, then she's gone.
 - Wick's Rabbit Hole Report: every few days at a varied time, he empties his pockets: holes chased, the one useful find, the idea-jar. He picks the next time himself.
-- Quill's Context Fishing: a few evenings a week, at most three targeted questions about missing, stale, or unknown context in the docs and memory. Answers go through the normal memory and docs path. Separate from the dream sequence.
+- Quill's Context Fishing: a few evenings a week, up to two targeted practical or gap questions about missing, stale, or unknown context in the docs and memory, plus a third broader question about the larger picture of the user's life. Asked plainly, with no built-in outs. Answers go through the normal memory and docs path. Separate from the dream sequence.
 
 Danger (opt-in only, high difficulty; warn the user before scheduling these):
 - Twice a month, on the 1st and 3rd Monday, early Monday overnight after Cleo's sweep and before the meeting: Abathur's Evolution Routine. Read the dream sequence and last Friday's ship's log, revisit the last experiment, then propose a small change to how the system learns and improves itself, ready for the meeting. Keep demonstrated wins; apply only within explicit user authorization.
