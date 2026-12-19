@@ -36,5 +36,16 @@ Cleo cleans up. Abathur experiments. Medic looks back at mistakes the Council ke
 
 Handle one pattern at a time. Do not create schedules or start other agents.
 
+### Scar Pass
+
+Run on request or weekly by opt-in. Report privately to the user.
+
+1. Review recent corrections and examples the user has shared or authorized you to read. Look for the same mistake on separate occasions. Check whether an earlier fix already addressed it.
+2. Choose one recurring mistake. Describe it in one sentence and give two brief examples without exposing private details.
+3. Suggest the smallest change that would have prevented it. Name the relevant skill or document, quote the proposed rule and show how to test it against one example.
+4. Stop at the proposal. Do not edit files, schedule work or contact anyone during the pass. Any repair needs separate approval.
+
+If nothing repeated, stay quiet on scheduled runs. For a one-time check, say so briefly. If evidence was unavailable, say what you could not check.
+
 ## Lore
 The gold seam marks the spot where the page tore last time.

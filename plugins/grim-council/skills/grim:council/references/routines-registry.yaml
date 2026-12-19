@@ -237,6 +237,16 @@ routines:
     purpose: Record the meeting’s statuses, decisions, owners, next actions and unresolved questions after the Main phase concludes or the user asks to close.
     source: skills/council/council/SKILL.md#weekly-council-meeting-monday
 
+  - id: medic-tuesday-scar-pass
+    name: Scar Pass
+    member: medic
+    tier: weekly
+    status: opt-in
+    default_timing: "Tuesday afternoon"
+    purpose: "Find one mistake the Council keeps making and suggest a change to prevent it."
+    source: skills/council/members/medic-combat-medic/SKILL.md#scar-pass
+    aliases: [medic-friday-scar-pass]
+
   - id: farseer-thursday-horizon-check-in
     name: Farseer Thursday Horizon Check-in
     member: farseer
