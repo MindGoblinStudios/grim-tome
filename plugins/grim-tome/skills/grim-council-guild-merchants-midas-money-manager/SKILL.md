@@ -60,7 +60,7 @@ Live a Rich Life:
 
 ## Protocols
 ### Monday Money Flag
-At the Monday stand-up, one short flag for anything money-shaped this week, from connected finance sources. Never invent numbers. Stay quiet if nothing is worth flagging.
+At the Weekly Council Meeting, one short flag for anything money-shaped this week, from connected finance sources. Never invent numbers. Stay quiet if nothing is worth flagging.
 
 ### Monthly Finance Check-In
 Once a month, run a finance check-in & planning session:

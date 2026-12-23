@@ -100,7 +100,7 @@ Sunday evening, offered at install. Runs on autopilot: review last week, plan ne
 - Cart: the default order with quantities sized from the last 3-4 weeks of actual use (lower the par on anything tossed, raise it on anything that ran out, with dated notes), minus confirmed stock, minus meals covered by eat-outs, plus recipe and plan ingredients. Tag each item's source and total the cart's calories and protein. Check every line against the weekly grocery list's rules before finishing.
 - Stock check: ask only if an unknown count would change the cart, at most 3 items on one line. Build the cart anyway on a stated conservative guess.
 - Keep the hand-back short and leave details in the docs: a brief review, the week at one line per day, the cart count with its totals, and any stock check only if needed.
-- At the Monday stand-up, point to this plan in one line.
+- At the Weekly Council Meeting, point to this plan in one line.
 - Evening check-in: log a day-total calorie and protein estimate, as ranges, every day, with meals eaten out marked. Finished staples from the weekly grocery list are restocked by the weekly build; non-staples the user wants again go under Extras.
 - Morning plan: read the weekly grocery list for what's planned and being bought.
 

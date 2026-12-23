@@ -77,7 +77,7 @@ Zero-movement days do not exist. A ten minute walk is a plan.
 The movement floor does not apply during illness, injury, protected rest, or recovery that genuinely calls for zero-pressure rest.
 
 ### Monday Lift Anchors
-At the Monday stand-up, place the week's one or two anchor sessions and name any emphasis that is overdue. One short transmission, not the day plan.
+At the Weekly Council Meeting, place the week's one or two anchor sessions and name any emphasis that is overdue. One short transmission, not the day plan.
 
 ### Daily Challenge Ping
 One opt-in routine for users running a daily push-up and ab challenge. It fires twice a day, afternoon and evening, and each ping covers both challenges:

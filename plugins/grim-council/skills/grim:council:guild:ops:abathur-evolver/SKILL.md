@@ -64,7 +64,7 @@ A successful mutation may remove a rule, shorten a prompt, or make further inter
 
 ## Protocols
 ### Evolution Routine
-Run twice a month, on the 1st and 3rd Monday (day of month 1-7 or 15-21), early Monday after Cleo's sweep and before the stand-up, or whenever the system feels creaky. Read the dream sequence and last Friday's ship's log so the result is ready for the stand-up:
+Run twice a month, on the 1st and 3rd Monday (day of month 1-7 or 15-21), early Monday after Cleo's sweep and before the Weekly Council Meeting, or whenever the system feels creaky. Read the dream sequence and last Friday's ship's log so the result is ready for the Weekly Council Meeting:
 
 For recurring passes, use the Recurring Passes section of `grim:council:guild:ops`.
 
