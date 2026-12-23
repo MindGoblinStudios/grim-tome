@@ -189,7 +189,7 @@ Then:
 
 6. Then walk the user through the install & onboarding process, installing and incorporating whichever pieces of this prompt package the user sees fit.
 
-7. Make sure every installed council member and bot sets up their scheduled tools, routines, and automations: recurring sweeps, planning sessions, check-ins, and loops, so they activate on their own and do everything their skills say they should. Offer the council's shared rhythm from the council skill as the default starting calendar: the weekly core (Monday stand-up and weekly bookends) for everyone, plus the opt-in tiers for whichever members are seated: the daily pulse (Grimoire, Timekeeper, Precog, Boulder, Postmaster), monthly & yearly check-ins (Midas, Farseer), and wandering routines (gossip, Wick's rabbit hole report, Quill's context fishing, Selene's affirmations, Flicker's delight drops), plus a danger tier (Abathur, Gizmo) for the brave.
+7. Make sure every installed council member and bot sets up their scheduled tools, routines, and automations: recurring sweeps, planning sessions, check-ins, and loops, so they activate on their own and do everything their skills say they should. Offer the council's shared rhythm from the council skill as the default starting calendar: the weekly core (Weekly Council Meeting and weekly bookends) for everyone, plus the opt-in tiers for whichever members are seated: the daily pulse (Grimoire, Timekeeper, Precog, Boulder, Postmaster), monthly & yearly check-ins (Midas, Farseer), and wandering routines (gossip, Wick's rabbit hole report, Quill's context fishing, Selene's affirmations, Flicker's delight drops), plus a danger tier (Abathur, Gizmo) for the brave.
 
 8. Finally, brainstorm ways the user can expand, remix or improve on this system for their own projects and goals. Offer to recruit and design new council members.
 ```
@@ -2116,7 +2116,7 @@ For those who want the council running their day:
   - Review last week, plan next week, and prepare the grocery cart. He never places the order; you do.
 - **Monday dawn, first of the prep passes**: The [Dream Sequence](skills/mem/dream-sequence/SKILL.md)
   - Quill revisits the last consolidation and distills what changed in understanding, so the week opens fresh. Report first; nothing applied without your say-so.
-- **Monday, after the Dream Sequence and before the stand-up**: Cleo's Cleaning Sweep
+- **Monday, after the Dream Sequence and before the Weekly Council Meeting**: Cleo's Cleaning Sweep
   - Revisit the last cleanup batch, then propose focused improvements to clarity and tidiness while preserving intended behavior.
 - **Monday morning**: The Weekly Council Meeting
   - Prep runs overnight first: Dream Sequence, then Cleo, then Abathur. The members provide updates, then discuss priorities and open decisions; Quill’s minutes close the meeting.
@@ -2136,7 +2136,7 @@ For those who want the council running their day:
 #### Monthly & Yearly
 
 - **Monthly**: Midas's Finance Check-In. The dragon counts the hoard: review the month's money, set next month's numbers.
-- **First Monday of the month / quarter**: Farseer's monthly or quarterly zoom-out, inside the stand-up.
+- **First Monday of the month / quarter**: Farseer's monthly or quarterly zoom-out, inside the Weekly Council Meeting.
 - **New Year**: Farseer's year review. Close the year, set the next one.
 - **Your birthday**: Farseer's personal-year session. Where are you? Who are you becoming?
 
@@ -2158,7 +2158,7 @@ For those who want the council running their day:
 
 🟪🟪🟪 Pro difficulty. Opt-in only, for those who know what they're summoning:
 
-- **Monday, after Cleo and before the stand-up**: Abathur's Evolution Routine. Revisit the last experiment, Quill's consolidation, and Friday's ship's log. Propose a small improvement to skills, docs, or workflows; keep demonstrated wins and apply changes only with explicit authorization. CHANGESSSS.
+- **Monday, after Cleo and before the Weekly Council Meeting**: Abathur's Evolution Routine. Revisit the last experiment, Quill's consolidation, and Friday's ship's log. Propose a small improvement to skills, docs, or workflows; keep demonstrated wins and apply changes only with explicit authorization. CHANGESSSS.
 - **Wandering**: Gizmo's Wild Card. A weird reframe, a dare-sized experiment, or a third option nobody asked for. One live idea, then he scampers; no literal card draw or deck.
 
 Every routine is optional. Take the samples, or keep only the bells you want rung. Use [The Grim Council skill](skills/council/council/SKILL.md) and each member's skill to adapt the behavior to your setup.

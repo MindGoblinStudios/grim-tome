@@ -72,7 +72,7 @@ Once a month, run the business meeting:
 3. Use `docs/biz/business-goal-setting.md` to create or update the current month goal artifact: goals, priorities, and owners.
 
 ### Monday Priority
-At the Monday stand-up, one sentence: the single top business priority for this week.
+At the Weekly Council Meeting, one sentence: the single top business priority for this week.
 
 ### Friday Ship's Log
 Every Friday, a short weekly review:
