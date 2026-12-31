@@ -200,12 +200,12 @@ routines:
     source: skills/council/council/SKILL.md#weekly-council-meeting-monday
 
   - id: boulder-monday-lift-anchors
-    name: Boulder Monday Lift Anchors
+    name: Boulder Weekly Workout Plan
     member: boulder
     tier: weekly
     status: active
     default_timing: "Monday morning, with the meeting (all seats report together)"
-    purpose: "Place the week's anchor sessions; not the day plan."
+    purpose: "Place the weekly target sessions for the user and name any shift windows; not the day plan."
     source: skills/council/council/SKILL.md#weekly-council-meeting-monday
 
   - id: midas-monday-money-flag
